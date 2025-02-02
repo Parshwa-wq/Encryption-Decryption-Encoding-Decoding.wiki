@@ -15,7 +15,6 @@
 <ul>
 <li>A substitution cipher that shifts characters by a fixed number.</li>
 <li><strong>Example</strong>: <code inline="">HELLO</code> with a shift of 3 → <code inline="">KHOOR</code></li>
-<li><a href="https://chatgpt.com/src/caesar_cipher.py">Implementation</a></li>
 </ul>
 <h3>ROT13</h3>
 <ul>
