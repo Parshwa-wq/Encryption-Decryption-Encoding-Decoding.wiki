@@ -72,20 +72,6 @@ Use Cases | Data transmission, data storage, URL formatting | Secure communicati
 <li><strong>Encryption</strong> is like locking a message in a <strong>safe</strong>—only someone with the right key can open it.</li>
 </ul>
 <hr>
-<hr>
-<h2>How to Use</h2>
-<ol>
-<li>Clone the repository:
-<pre><code class="language-bash">git clone https://github.com/yourusername/encryption-project.git
-cd encryption-project
-</code></pre>
-</li>
-<li>Run the encryption scripts:
-<pre><code class="language-bash">python caesar_cipher.py "Hello" 3
-</code></pre>
-</li>
-</ol>
-<hr>
 <h2>Security Considerations</h2>
 <ul>
 <li>Encoding is not encryption; do not use it for security purposes.</li>
