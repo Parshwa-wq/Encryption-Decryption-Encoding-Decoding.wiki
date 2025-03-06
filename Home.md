@@ -72,6 +72,26 @@ Use Cases | Data transmission, data storage, URL formatting | Secure communicati
 <li><strong>Encryption</strong> is like locking a message in a <strong>safe</strong>—only someone with the right key can open it.</li>
 </ul>
 <hr>
+
+ ## How to Use
+
+To use or contribute to the systems in this repository, follow these simple steps:
+
+### 1. Clone the Repository
+
+```vb
+git clone https://github.com/Parshwa-wq/Encryption-Decryption-Encoding-Decoding.git
+```
+### 2. Choose the System Method(Encryption/Decryption/Encode/Dcecode)
+- Select the system you want to work on from the available directories.
+
+- For example, to work with the Shopping_list_Tracker:
+
+```vb
+cd Encode
+cd Base64
+```
+<hr>
 <h2>Security Considerations</h2>
 <ul>
 <li>Encoding is not encryption; do not use it for security purposes.</li>
